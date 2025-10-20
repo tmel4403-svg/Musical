@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Tiles Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🎵 Race to Redemption: Music Tiles</h1>
+
+  <!-- Player Setup -->
+  <div id="player-setup">
+    <input type="text" id="playerName" placeholder="Your name" />
+    <input type="text" id="friendName" placeholder="Friend's name" />
+  </div>
+
+  <!-- Multiplayer Challenge Setup -->
+  <div id="challenge-setup">
+    <input type="text" id="challengeCode" placeholder="Challenge code" />
+    <button onclick="createChallenge()">Create Challenge</button>
+    <button onclick="joinChallenge()">Join Challenge</button>
+  </div>
+
+  <!-- Game Area -->
+  <div id="game-container"></div>
+
+  <!-- Music File -->
+  <audio id="music" src="Speechless.mp3" preload="auto"></audio>
+
+  <!-- Start Button -->
+  <button onclick="startGame()">Start Game</button>
+
+  <!-- Game Logic -->
+  <script src="script.js"></script>
+</body>
+</html>

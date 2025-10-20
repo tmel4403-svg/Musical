@@ -1,0 +1,89 @@
+/* Full-screen beach background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background: url('https://wallpaperaccess.com/full/169950.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* Title styling */
+h1 {
+  margin-top: 30px;
+  font-size: 32px;
+  color: #f0f0f0;
+  text-shadow: 1px 1px 3px #000;
+}
+
+/* Player name inputs */
+#player-setup {
+  margin-top: 20px;
+}
+
+#player-setup input {
+  padding: 8px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Game container */
+#game-container {
+  position: relative;
+  width: 300px;
+  height: 500px;
+  margin: 30px auto;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+/* Falling tiles */
+.tile {
+  position: absolute;
+  width: 100px;
+  height: 150px; /* longer tile for harder gameplay */
+  background: #00f;
+  border-radius: 8px;
+  left: calc(100% * var(--lane) / 3);
+  animation: fall var(--fall-speed, 3s) linear forwards;
+  box-shadow: 0 0 10px rgba(0, 0, 255, 0.5);
+}
+
+/* Tile animation */
+@keyframes fall {
+  from { top: -150px; }
+  to { top: 500px; }
+}
+
+/* Score display */
+#score {
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #ffffff;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: #0f3460;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1a1a2e;
+}
